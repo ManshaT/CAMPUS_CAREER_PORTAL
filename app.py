@@ -5,7 +5,7 @@ import os
 
 # --- PAGE CONFIGURATION & CSS ---
 st.set_page_config(
-    page_title="PESU ResuMate",
+    page_title="Campus Career Portal",
     page_icon="🎓",
     layout="wide",
 )
@@ -60,7 +60,7 @@ def logout():
 
 # --- SIDEBAR NAVIGATION ---
 with st.sidebar:
-    st.title("🎓 PESU RESUMATE")
+    st.title("🎓 Campus Career Portal")
     
     if st.session_state['logged_in']:
         st.success(f"Logged in as: **{st.session_state['user_role'].upper()}**")
@@ -94,8 +94,8 @@ with st.sidebar:
         
 # --- MAIN PAGE CONTENT ---
 if not st.session_state['logged_in']:
-    st.title("Welcome to PESU RESUMATE 🌐")
-    st.subheader("Your Ultimate Campus Placement Portal")
+    st.title("Welcome to Campus Career Portal 🌐")
+    st.subheader("Your Ultimate Campus Career Portal")
     st.markdown("""
         Use the sidebar to **Login** or **Register** to access job postings, manage profiles, 
         and streamline the placement process.
